@@ -11,6 +11,7 @@ account beneath it, at its repository's name:
 | this one | <https://nberkyilmaz.com/> |
 | [departure-brief](https://github.com/nberkyilmaz/departure-brief) | <https://nberkyilmaz.com/departure-brief/> |
 | [hours-to-go](https://github.com/nberkyilmaz/hours-to-go) | <https://nberkyilmaz.com/hours-to-go/> |
+| [calorie-tracker](https://github.com/nberkyilmaz/calorie-tracker) | <https://nberkyilmaz.com/calorie-tracker/> (the demo) |
 
 So a project needs nothing of its own to appear here: publish it with GitHub Pages and build it for
 the path `/<repository>/`. Turning a project's Pages off takes it off the domain.
@@ -46,6 +47,9 @@ and the card says what's drawn. Without JavaScript the sky is the sunset.
 
 `assets/og.jpg` is what LinkedIn, Slack and messages show for a link to the site: a 1200×630
 screenshot of a page drawn in the hero's style. Make it again if the name or the role line changes.
+
+`sitemap.xml` and `robots.txt` are for search engines: the sitemap lists the home page and the projects. Add a
+project to it when its page goes up.
 
 `404.html` is the page GitHub Pages serves for any address on the domain that doesn't exist.
 
